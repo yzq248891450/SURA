@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root version='1'>
+	<enable value='1'/> <!--模块开关-->
+	<rxports>
+		<!-- 网卡配置：rxtxport=网卡名, rxtx_mode=模式, cpu=CPU绑定 -->
+		<port rxport='enp2s0' rxtx_mode='3' cpu='0' copyto='1'/> 
+	</rxports>
+	<txports>
+		<port rxport='enp3s0' rxtx_mode='3' cpu='0' copyto='1'/> 
+	</txports>
+</root>

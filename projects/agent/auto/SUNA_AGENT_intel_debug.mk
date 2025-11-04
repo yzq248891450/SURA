@@ -1,0 +1,8 @@
+RTE_ENABLE=
+RTE_SDK=
+RTE_TARGET=
+SG_CSRCS=/home/dpdk/SDK/modules/mod_common/common_c/modules.c /home/dpdk/SDK/modules/mod_common/common_c/main.c /home/dpdk/SDK/modules/mod_common/common_c/rsn_cmd.c /home/dpdk/SDK/modules/mod_common/common_c/tinlog.c /home/dpdk/SDK/modules/mod_common/common_c/rsn_log.c /home/dpdk/SDK/modules/mod_common/common_c/rsn_hooker.c /home/dpdk/SDK/modules/mod_common/common_c/rsn_xml2.c /home/dpdk/SDK/modules/mod_common/common_c/rsn_mmap.c /home/dpdk/SDK/modules/mod_tools/tools_c/rsn_mempool.c /home/dpdk/SDK/modules/mod_tools/tools_c/cache.c /home/dpdk/SDK/modules/mod_tools/tools_c/mqueue.c /home/dpdk/SDK/modules/mod_tools/tools_c/ringbuffer.c /home/dpdk/SDK/modules/mod_tools/tools_c/squeue.c /home/dpdk/SDK/modules/mod_netcore/netcore_c/buss_core.c /home/dpdk/SDK/modules/mod_netcore/netcore_c/rxtx_core.c /home/dpdk/SDK/modules/mod_agent/agent_c/suna_agent.c
+SG_CFLAGS=-DSG_CPU_INTEL -DSG_CPU_VENDOR="intel" -W -Wall -O0 -ggdb3 -DSG_COMPILE_DEBUG -fopenmp -DSG_COMPILE_MODE="debug" -DSG_VERSION="" -DSG_MAKE_APP -DSG_MAKE_MODE="APP" -include /home/dpdk/SDK/projects/agent/auto/SUNA_AGENT_intel_debug.h   -I/home/dpdk/SDK/libs/libcurl/include -I/home/dpdk/SDK/libs/libxml2/include -I/home/dpdk/SDK/modules/mod_common/common_h -I/home/dpdk/SDK/modules/mod_tools/tools_h -I/home/dpdk/SDK/modules/mod_netcore/netcore_h -I/home/dpdk/SDK/modules/mod_agent/agent_h
+SG_LDLIBS=-L/usr/lib64 -lm -lstdc++ -lpthread -lz -lpcap -lsasl2 /home/dpdk/SDK/libs/libcurl/libcurl.a /home/dpdk/SDK/libs/libxml2/libxml2.a
+SG_TARGET=SUNA_AGENT-intel-debug
+SG_BUILD_PATH=/home/dpdk/SDK/projects/agent/build

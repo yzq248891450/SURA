@@ -1,0 +1,1 @@
+cmd_/home/dpdk/SDK/kmod/joskmod/joskm/Module.symvers := sed 's/ko$$/o/' /home/dpdk/SDK/kmod/joskmod/joskm/modules.order | scripts/mod/modpost -m -a  -o /home/dpdk/SDK/kmod/joskmod/joskm/Module.symvers -e -i Module.symvers   -T -

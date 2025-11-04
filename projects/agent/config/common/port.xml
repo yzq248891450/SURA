@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<port>
+	<phy_port_list>
+		<promisc value='1'/><!--默认开启混杂-->
+		<nr_ques value='2'/><!--网卡默认队列数-->
+		<rx_enable value='1'/>
+		<tx_enable value='1'/>
+		<rx_mbufs_power value='20'/><!--rx mbuf数量-->
+		<tx_mbufs_power value='16'/><!--默认tx mbuf数量-->
+		<rx_burst value='32'/><!--默认rx突发数-->
+		<tx_burst value='32'/><!--默认tx突发数-->
+		<rx_mbuf_room value='0'/><!--收包mbuf空间大小--><!--0表示RTE_MBUF_DEFAULT_BUF_SIZE-->
+		<tx_mbuf_room value='0'/><!--发包mbuf空间大小--><!--0表示RTE_MBUF_DEFAULT_BUF_SIZE-->
+		<rx_priv_size value='0' />
+		<tx_priv_size value='0' />
+		<rx_desc value='16384'/><!--默认rx描述符(rx队列容量)-->
+		<tx_desc value='8192'/><!--默认tx描述符(tx队列容量)-->
+		<tx_free_thresh value='128'/><!--对于fp40e/ixgbe，发包时，发送完后缓存的mbuf的数量-->
+		<mtu value='2048'/><!--默认MTU-->
+		<stat_calc value='0'/>
+
+		<phy_port>
+			<name value='PORT0'/><!--PORT物理名称，和rsnlib-rte.conf对应-->
+			<cores value='64,64'/><!--PORT占用核心-->
+		</phy_port>
+		<phy_port>
+			<name value='PORT1'/>
+			<cores value='68,68'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT2'/>
+			<cores value='72,72'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT3'/>
+			<cores value='76,76'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT4'/>
+			<cores value='80,80'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT5'/>
+			<cores value='84,84'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT6'/>
+			<cores value='88,88'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT7'/>
+			<cores value='92,92'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT8'/>
+			<cores value='96,96'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT9'/>
+			<cores value='100,100'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT10'/>
+			<cores value='104,104'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT11'/>
+			<cores value='108,108'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT12'/>
+			<cores value='112,112'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT13'/>
+			<cores value='116,116'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT14'/>
+			<cores value='120,120'/>
+		</phy_port>
+		<phy_port>
+			<name value='PORT15'/>
+			<cores value='124,124'/>
+		</phy_port>
+	</phy_port_list>
+</port>
+
